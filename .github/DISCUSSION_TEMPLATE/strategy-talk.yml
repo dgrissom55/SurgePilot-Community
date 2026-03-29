@@ -1,0 +1,14 @@
+title: "Strategy Talk"
+labels: ["strategy"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Discuss trading strategies, share backtesting results, and learn from each other. Nothing here is financial advice.
+
+  - type: textarea
+    id: topic
+    attributes:
+      label: What do you want to discuss?
+    validations:
+      required: true

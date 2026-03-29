@@ -1,0 +1,14 @@
+title: "Show & Tell"
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share what you've built with SurgePilot — bots, strategies, setups, or results you're proud of.
+
+  - type: textarea
+    id: showcase
+    attributes:
+      label: What are you sharing?
+    validations:
+      required: true

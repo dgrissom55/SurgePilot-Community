@@ -1,0 +1,21 @@
+title: "Q&A"
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask a question about SurgePilot. The community and team will help.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      placeholder: "How do I..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Any relevant details (exchange, strategy type, control level, etc.)

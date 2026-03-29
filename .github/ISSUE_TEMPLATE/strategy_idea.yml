@@ -1,0 +1,72 @@
+name: Strategy Idea
+description: Share a trading strategy concept for the community
+title: "[Strategy]: "
+labels: ["strategy", "community"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share a trading strategy idea with the SurgePilot community! This is for educational discussion — nothing here constitutes financial advice.
+
+  - type: textarea
+    id: overview
+    attributes:
+      label: Strategy overview
+      description: Describe the strategy in plain language.
+      placeholder: "This strategy targets sideways markets by..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Strategy type
+      options:
+        - Grid Trading
+        - Signal-Based (RSI, MACD, etc.)
+        - DCA (Dollar Cost Averaging)
+        - Momentum / Breakout
+        - Mean Reversion
+        - Custom / Hybrid
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: conditions
+    attributes:
+      label: Market conditions
+      description: What market conditions is this strategy best suited for?
+      placeholder: "Works best in ranging/sideways markets with moderate volatility..."
+
+  - type: textarea
+    id: indicators
+    attributes:
+      label: Indicators and signals
+      description: What technical indicators or data points does it use?
+      placeholder: "RSI below 30 combined with buy/sell ratio above 1.5..."
+
+  - type: textarea
+    id: results
+    attributes:
+      label: Backtesting results (if any)
+      description: Have you tested this? Share any results.
+
+  - type: dropdown
+    id: pairs
+    attributes:
+      label: Recommended trading pairs
+      options:
+        - BTC-USD
+        - ETH-USD
+        - Multiple pairs
+        - Pair-agnostic
+        - Other
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I understand this is for educational discussion and not financial advice
+          required: true
