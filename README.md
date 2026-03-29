@@ -22,7 +22,7 @@ SurgePilot takes the best of vibe trading and AI agent bots — then goes furthe
 |----------|------|
 | **Launch App** | [surgepilot.app](https://surgepilot.app) |
 | **Marketing Site** | [surgepilot.com](https://surgepilot.com) |
-| **Discord Community** | [Join Discord](https://discord.gg/surgepilot) |
+| **Discord Community** | [Join Discord](https://discord.gg/KyTVDNdB) |
 
 ## This Repository
 
@@ -49,7 +49,7 @@ This is the **public community hub** for SurgePilot. Use it to:
 
 - **Bug or issue with the app?** [Open an issue](../../issues/new?template=bug_report.yml)
 - **General question?** [Start a discussion](../../discussions)
-- **Chat with the community?** [Join Discord](https://discord.gg/surgepilot)
+- **Chat with the community?** [Join Discord](https://discord.gg/KyTVDNdB)
 - **Security concern?** See [SECURITY.md](./SECURITY.md)
 
 ## License
